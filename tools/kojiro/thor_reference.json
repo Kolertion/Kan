@@ -1,0 +1,4089 @@
+{
+ "source": "Thor.bbmodel",
+ "bounds": {
+  "lo": [
+   -10.9988,
+   3.22,
+   -6.4269
+  ],
+  "hi": [
+   10.9988,
+   49.4346,
+   7.1168
+  ]
+ },
+ "cubes": 1480,
+ "project": {
+  "meta": {
+   "format_version": "5.0",
+   "model_format": "geckolib_model",
+   "box_uv": false
+  },
+  "model_identifier": "",
+  "front_gui_light": false,
+  "visible_box": [
+   3,
+   4.5,
+   1.75
+  ],
+  "variable_placeholders": "",
+  "multi_file_ruleset": "",
+  "variable_placeholder_buttons": [],
+  "timeline_setups": [],
+  "unhandled_root_fields": {},
+  "geckolib_modid": "",
+  "resolution": {
+   "width": 1024,
+   "height": 1024
+  },
+  "display": {},
+  "geckolib_model_type": "Entity"
+ },
+ "group_template": {
+  "export": true,
+  "locked": false,
+  "scope": 0,
+  "selected": false,
+  "visibility": true,
+  "_static": {
+   "properties": {},
+   "temp_data": {}
+  },
+  "reset": false,
+  "shade": true,
+  "mirror_uv": false,
+  "autouv": 0,
+  "primary_selected": false
+ },
+ "element_template": {
+  "box_uv": false,
+  "render_order": "default",
+  "locked": false,
+  "export": true,
+  "scope": 0,
+  "allow_mirror_modeling": true,
+  "autouv": 0,
+  "type": "cube"
+ },
+ "texture_template": {
+  "folder": "block",
+  "namespace": "",
+  "id": "0",
+  "group": "",
+  "scope": 0,
+  "width": 1024,
+  "height": 1024,
+  "uv_width": 1024,
+  "uv_height": 1024,
+  "particle": false,
+  "use_as_default": false,
+  "layers_enabled": false,
+  "sync_to_project": "",
+  "file_format": "png",
+  "render_mode": "default",
+  "render_sides": "auto",
+  "wrap_mode": "limited",
+  "pbr_channel": "color",
+  "fps": 7,
+  "force_translucent": false,
+  "frame_time": 1,
+  "frame_order_type": "loop",
+  "frame_order": "",
+  "frame_interpolate": false,
+  "visible": true,
+  "internal": true,
+  "saved": true
+ },
+ "bones": [
+  {
+   "name": "root",
+   "parent": null,
+   "origin": [
+    0,
+    -3.4,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "pelvis_connection",
+   "parent": "root",
+   "origin": [
+    0,
+    26,
+    0.2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hip_right",
+   "parent": "pelvis_connection",
+   "origin": [
+    2.55,
+    26.3,
+    0.1
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "rightLeg",
+   "parent": "hip_right",
+   "origin": [
+    2.65,
+    15.9,
+    -0.1
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "RightFoot",
+   "parent": "rightLeg",
+   "origin": [
+    2.65,
+    5.7,
+    0.35
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hip_left2",
+   "parent": "pelvis_connection",
+   "origin": [
+    -2.55,
+    26.3,
+    0.1
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "leftLeg2",
+   "parent": "hip_left2",
+   "origin": [
+    -2.65,
+    15.9,
+    -0.1
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "LeftFoot2",
+   "parent": "leftLeg2",
+   "origin": [
+    -2.65,
+    5.7,
+    0.35
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_sash_mid2",
+   "parent": "root",
+   "origin": [
+    0,
+    28.8,
+    0.2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "thor_sash2",
+   "parent": "tor_sash_mid2",
+   "origin": [
+    0,
+    28.8,
+    0.2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "thor_belt",
+   "parent": "thor_sash2",
+   "origin": [
+    0,
+    28.8,
+    0.2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "belt_inner_lining",
+   "parent": "thor_belt",
+   "origin": [
+    0,
+    28.8,
+    0.2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_tunic_gathered_waist",
+   "parent": "thor_sash2",
+   "origin": [
+    0,
+    30.4,
+    0.2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tunic_soft_waist_71",
+   "parent": "tor_tunic_gathered_waist",
+   "origin": [
+    0,
+    27.3,
+    0.2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tunic_gather_15",
+   "parent": "thor_sash2",
+   "origin": [
+    4.42601,
+    24.07446,
+    0.07816
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt",
+   "parent": "tor_sash_mid2",
+   "origin": [
+    0,
+    27.5,
+    0.2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt02",
+   "parent": "tor_skirt",
+   "origin": [
+    2.7089,
+    27.8,
+    -2.1022
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt02b",
+   "parent": "tor_skirt02",
+   "origin": [
+    3.8428,
+    17.8,
+    -3.439
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt02g",
+   "parent": "tor_skirt",
+   "origin": [
+    3.2857,
+    27.8,
+    -1.5112
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt02gb",
+   "parent": "tor_skirt02g",
+   "origin": [
+    4.6612,
+    17.8,
+    -2.4709
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt03",
+   "parent": "tor_skirt",
+   "origin": [
+    3.9651,
+    27.8,
+    -0.972
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt03b",
+   "parent": "tor_skirt03",
+   "origin": [
+    5.6249,
+    17.8,
+    -1.5878
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt03g",
+   "parent": "tor_skirt",
+   "origin": [
+    4.0596,
+    27.8,
+    -0.2673
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt03gb",
+   "parent": "tor_skirt03g",
+   "origin": [
+    5.759,
+    17.8,
+    -0.4335
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt04",
+   "parent": "tor_skirt",
+   "origin": [
+    4.2807,
+    27.8,
+    0.4244
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt04b",
+   "parent": "tor_skirt04",
+   "origin": [
+    6.0726,
+    17.8,
+    0.6994
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt04g",
+   "parent": "tor_skirt",
+   "origin": [
+    3.8704,
+    27.8,
+    1.0756
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt04gb",
+   "parent": "tor_skirt04g",
+   "origin": [
+    5.4905,
+    17.8,
+    1.766
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt05",
+   "parent": "tor_skirt",
+   "origin": [
+    3.5808,
+    27.8,
+    1.7556
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt05b",
+   "parent": "tor_skirt05",
+   "origin": [
+    5.0797,
+    17.8,
+    2.8799
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt05g",
+   "parent": "tor_skirt",
+   "origin": [
+    2.763,
+    27.8,
+    2.1989
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt05gb",
+   "parent": "tor_skirt05g",
+   "origin": [
+    3.9196,
+    17.8,
+    3.6059
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt06",
+   "parent": "tor_skirt",
+   "origin": [
+    2.0313,
+    27.8,
+    2.706
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt06b",
+   "parent": "tor_skirt06",
+   "origin": [
+    2.8817,
+    17.8,
+    4.4366
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt06g",
+   "parent": "tor_skirt",
+   "origin": [
+    1.0001,
+    27.8,
+    2.8361
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt06gb",
+   "parent": "tor_skirt06g",
+   "origin": [
+    1.4187,
+    17.8,
+    4.6497
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt07",
+   "parent": "tor_skirt",
+   "origin": [
+    0,
+    27.8,
+    3.05
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt07b",
+   "parent": "tor_skirt07",
+   "origin": [
+    0,
+    17.8,
+    5
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt07g",
+   "parent": "tor_skirt",
+   "origin": [
+    -1.0001,
+    27.8,
+    2.8361
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt07gb",
+   "parent": "tor_skirt07g",
+   "origin": [
+    -1.4187,
+    17.8,
+    4.6497
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt08",
+   "parent": "tor_skirt",
+   "origin": [
+    -2.0313,
+    27.8,
+    2.706
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt08b",
+   "parent": "tor_skirt08",
+   "origin": [
+    -2.8817,
+    17.8,
+    4.4366
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt08g",
+   "parent": "tor_skirt",
+   "origin": [
+    -2.763,
+    27.8,
+    2.1989
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt08gb",
+   "parent": "tor_skirt08g",
+   "origin": [
+    -3.9196,
+    17.8,
+    3.6059
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt09",
+   "parent": "tor_skirt",
+   "origin": [
+    -3.5808,
+    27.8,
+    1.7556
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt09b",
+   "parent": "tor_skirt09",
+   "origin": [
+    -5.0797,
+    17.8,
+    2.8799
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt09g",
+   "parent": "tor_skirt",
+   "origin": [
+    -3.8704,
+    27.8,
+    1.0756
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt09gb",
+   "parent": "tor_skirt09g",
+   "origin": [
+    -5.4905,
+    17.8,
+    1.766
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt10",
+   "parent": "tor_skirt",
+   "origin": [
+    -4.2807,
+    27.8,
+    0.4244
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt10b",
+   "parent": "tor_skirt10",
+   "origin": [
+    -6.0726,
+    17.8,
+    0.6994
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt10g",
+   "parent": "tor_skirt",
+   "origin": [
+    -4.0596,
+    27.8,
+    -0.2673
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt10gb",
+   "parent": "tor_skirt10g",
+   "origin": [
+    -5.759,
+    17.8,
+    -0.4335
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt11",
+   "parent": "tor_skirt",
+   "origin": [
+    -3.9651,
+    27.8,
+    -0.972
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt11b",
+   "parent": "tor_skirt11",
+   "origin": [
+    -5.6249,
+    17.8,
+    -1.5878
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt11g",
+   "parent": "tor_skirt",
+   "origin": [
+    -3.2857,
+    27.8,
+    -1.5112
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt11gb",
+   "parent": "tor_skirt11g",
+   "origin": [
+    -4.6612,
+    17.8,
+    -2.4709
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt12",
+   "parent": "tor_skirt",
+   "origin": [
+    -2.7089,
+    27.8,
+    -2.1022
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt12b",
+   "parent": "tor_skirt12",
+   "origin": [
+    -3.8428,
+    17.8,
+    -3.439
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_front_flap_1",
+   "parent": "tor_skirt",
+   "origin": [
+    1.24,
+    27.8,
+    -2.6
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "robe_gold_openwork_R",
+   "parent": "tor_front_flap_1",
+   "origin": [
+    1.24,
+    27.8,
+    -2.6
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_front_flap_-1",
+   "parent": "tor_skirt",
+   "origin": [
+    -1.24,
+    27.8,
+    -2.6
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "robe_gold_openwork_L",
+   "parent": "tor_front_flap_-1",
+   "origin": [
+    -1.24,
+    27.8,
+    -2.6
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt01wy",
+   "parent": "tor_skirt",
+   "origin": [
+    0.07061,
+    22.59312,
+    -3.59843
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt01w",
+   "parent": "tor_skirt01wy",
+   "origin": [
+    0.07061,
+    22.59312,
+    -3.59843
+   ],
+   "rotation": [
+    -25.463,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt02wy",
+   "parent": "tor_skirt",
+   "origin": [
+    4.20439,
+    22.59312,
+    -3.48473
+   ],
+   "rotation": [
+    0,
+    -15.9004,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt02w",
+   "parent": "tor_skirt02wy",
+   "origin": [
+    4.20439,
+    22.59312,
+    -3.48473
+   ],
+   "rotation": [
+    -26.577,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt03wy",
+   "parent": "tor_skirt",
+   "origin": [
+    5.4568,
+    22.59312,
+    -2.52153
+   ],
+   "rotation": [
+    0,
+    -55.9576,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt03w",
+   "parent": "tor_skirt03wy",
+   "origin": [
+    5.4568,
+    22.59312,
+    -2.52153
+   ],
+   "rotation": [
+    -50.508,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt04wy",
+   "parent": "tor_skirt",
+   "origin": [
+    6.00871,
+    22.59312,
+    0.07816
+   ],
+   "rotation": [
+    0,
+    -90,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt04w",
+   "parent": "tor_skirt04wy",
+   "origin": [
+    6.00871,
+    22.59312,
+    0.07816
+   ],
+   "rotation": [
+    -33.341,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt05wy",
+   "parent": "tor_skirt",
+   "origin": [
+    5.4568,
+    22.59312,
+    2.67785
+   ],
+   "rotation": [
+    0,
+    -124.0424,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt05w",
+   "parent": "tor_skirt05wy",
+   "origin": [
+    5.4568,
+    22.59312,
+    2.67785
+   ],
+   "rotation": [
+    -50.508,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt06wy",
+   "parent": "tor_skirt",
+   "origin": [
+    4.20439,
+    22.59312,
+    3.64104
+   ],
+   "rotation": [
+    0,
+    -164.0996,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt06w",
+   "parent": "tor_skirt06wy",
+   "origin": [
+    4.20439,
+    22.59312,
+    3.64104
+   ],
+   "rotation": [
+    -39.362,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt07wy",
+   "parent": "tor_skirt",
+   "origin": [
+    0.07061,
+    22.59312,
+    3.75475
+   ],
+   "rotation": [
+    0,
+    -180,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt07w",
+   "parent": "tor_skirt07wy",
+   "origin": [
+    0.07061,
+    22.59312,
+    3.75475
+   ],
+   "rotation": [
+    -36.529,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt08wy",
+   "parent": "tor_skirt",
+   "origin": [
+    -4.06316,
+    22.59312,
+    3.64104
+   ],
+   "rotation": [
+    0,
+    164.0996,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt08w",
+   "parent": "tor_skirt08wy",
+   "origin": [
+    -4.06316,
+    22.59312,
+    3.64104
+   ],
+   "rotation": [
+    -39.362,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt09wy",
+   "parent": "tor_skirt",
+   "origin": [
+    -5.31557,
+    22.59312,
+    2.67785
+   ],
+   "rotation": [
+    0,
+    124.0424,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt09w",
+   "parent": "tor_skirt09wy",
+   "origin": [
+    -5.31557,
+    22.59312,
+    2.67785
+   ],
+   "rotation": [
+    -52.629,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt10wy",
+   "parent": "tor_skirt",
+   "origin": [
+    -5.86749,
+    22.59312,
+    0.07816
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt10w",
+   "parent": "tor_skirt10wy",
+   "origin": [
+    -5.86749,
+    22.59312,
+    0.07816
+   ],
+   "rotation": [
+    -34.226,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt11wy",
+   "parent": "tor_skirt",
+   "origin": [
+    -5.31557,
+    22.59312,
+    -2.52153
+   ],
+   "rotation": [
+    0,
+    55.9576,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt11w",
+   "parent": "tor_skirt11wy",
+   "origin": [
+    -5.31557,
+    22.59312,
+    -2.52153
+   ],
+   "rotation": [
+    -52.629,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt12wy",
+   "parent": "tor_skirt",
+   "origin": [
+    -4.06316,
+    22.59312,
+    -3.48473
+   ],
+   "rotation": [
+    0,
+    15.9004,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt12w",
+   "parent": "tor_skirt12wy",
+   "origin": [
+    -4.06316,
+    22.59312,
+    -3.48473
+   ],
+   "rotation": [
+    -26.577,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt01g",
+   "parent": "tor_skirt",
+   "origin": [
+    3.00028,
+    22.59312,
+    -3.37416
+   ],
+   "rotation": [
+    4.639,
+    -5.146,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt01gb",
+   "parent": "tor_skirt01g",
+   "origin": [
+    3.00028,
+    17.21469,
+    -3.37416
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt12g",
+   "parent": "tor_skirt",
+   "origin": [
+    -2.85905,
+    22.59312,
+    -3.37416
+   ],
+   "rotation": [
+    5.005,
+    5.146,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt12gb",
+   "parent": "tor_skirt12g",
+   "origin": [
+    -2.85905,
+    17.21469,
+    -3.37416
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_sash_mid3",
+   "parent": "root",
+   "origin": [
+    0,
+    28.8,
+    0.2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "thor_sash3",
+   "parent": "tor_sash_mid3",
+   "origin": [
+    0,
+    28.8,
+    0.2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "thor_belt2",
+   "parent": "thor_sash3",
+   "origin": [
+    0,
+    28.8,
+    -3
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "belt_inner_lining2",
+   "parent": "thor_belt2",
+   "origin": [
+    0,
+    28.8,
+    -3
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_tunic_gathered_waist2",
+   "parent": "thor_sash3",
+   "origin": [
+    0,
+    30.4,
+    0.2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tunic_soft_waist_2",
+   "parent": "tor_tunic_gathered_waist2",
+   "origin": [
+    0,
+    30.4,
+    0.2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "torso",
+   "parent": "root",
+   "origin": [
+    0,
+    29.4,
+    0.3
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "chest",
+   "parent": "torso",
+   "origin": [
+    0,
+    33.4,
+    0.5
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_sash_mid",
+   "parent": "chest",
+   "origin": [
+    -4.8,
+    41,
+    0.3
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "sash_mid",
+   "parent": "tor_sash_mid",
+   "origin": [
+    -4.8,
+    41,
+    0.3
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "sash_mid_cloth_04",
+   "parent": "sash_mid",
+   "origin": [
+    -4.6,
+    40.4,
+    -2.4
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "sash_mid_cloth_36",
+   "parent": "sash_mid",
+   "origin": [
+    -4.4,
+    40.2,
+    2.6
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "chest",
+   "origin": [
+    0,
+    42.3,
+    0.5
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "LeftEyelidBase",
+   "parent": "head",
+   "origin": [
+    0,
+    45.9,
+    -2.6
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "RightEyelidBase3",
+   "parent": "LeftEyelidBase",
+   "origin": [
+    0.45,
+    46.15,
+    -2.6
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Eye_r",
+   "parent": "head",
+   "origin": [
+    1.02,
+    45.5,
+    -2.4
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "RightEyelidBase2",
+   "parent": "Eye_r",
+   "origin": [
+    1.02,
+    45.5,
+    -2.4
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "new_eye_iris_1",
+   "parent": "RightEyelidBase2",
+   "origin": [
+    0.98,
+    45.5,
+    -2.5
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "head3",
+   "parent": "head",
+   "origin": [
+    0,
+    44,
+    -1
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "RightEyelidBase4",
+   "parent": "head3",
+   "origin": [
+    0,
+    46.15,
+    -2.6
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "LeftEyelidBase4",
+   "parent": "RightEyelidBase4",
+   "origin": [
+    -0.45,
+    46.15,
+    -2.6
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "thor_mouth",
+   "parent": "head3",
+   "origin": [
+    0,
+    43.9,
+    -2.3
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "RightEyelidBase5",
+   "parent": "head3",
+   "origin": [
+    -1.22848,
+    40.45124,
+    0.35015
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tatu",
+   "parent": "RightEyelidBase5",
+   "origin": [
+    0.80701,
+    45.94711,
+    -3.59833
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "head2",
+   "parent": "head",
+   "origin": [
+    0,
+    42.3,
+    0.5
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Eye_l",
+   "parent": "head2",
+   "origin": [
+    -1.02,
+    45.5,
+    -2.4
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "LeftEyelidBase2",
+   "parent": "Eye_l",
+   "origin": [
+    -1.02,
+    45.5,
+    -2.4
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "new_eye_iris_2",
+   "parent": "LeftEyelidBase2",
+   "origin": [
+    -0.98,
+    45.5,
+    -2.5
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "head4",
+   "parent": "head2",
+   "origin": [
+    1.22848,
+    40.45124,
+    0.35015
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "thor_mouth_left",
+   "parent": "head4",
+   "origin": [
+    -0.685,
+    40.092,
+    -3.664
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair",
+   "parent": "head",
+   "origin": [
+    0,
+    47,
+    1
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair5",
+   "parent": "hair",
+   "origin": [
+    2.6,
+    46.6,
+    0.5
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair2",
+   "parent": "hair",
+   "origin": [
+    -2.6,
+    46.6,
+    0.5
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair7",
+   "parent": "hair2",
+   "origin": [
+    0.3,
+    48.8,
+    -2.2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair8",
+   "parent": "hair2",
+   "origin": [
+    -0.2,
+    48.82,
+    -2.15
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair10",
+   "parent": "hair2",
+   "origin": [
+    0.72,
+    48.82,
+    -2.1
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair9",
+   "parent": "hair2",
+   "origin": [
+    -1.3,
+    48.84,
+    -1.3
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair11",
+   "parent": "hair2",
+   "origin": [
+    1.4,
+    48.84,
+    -1.3
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "nose",
+   "parent": "head",
+   "origin": [
+    0,
+    44.15,
+    -2.3
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "body2",
+   "parent": "chest",
+   "origin": [
+    0,
+    33.4,
+    0.5
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "right arm",
+   "parent": "chest",
+   "origin": [
+    6.72364,
+    38.7,
+    0.2
+   ],
+   "rotation": [
+    0,
+    0,
+    7.5
+   ]
+  },
+  {
+   "name": "bone16",
+   "parent": "right arm",
+   "origin": [
+    8.92841,
+    38.24393,
+    -0.54616
+   ],
+   "rotation": [
+    -2.49762,
+    0.10901,
+    -1.75238
+   ]
+  },
+  {
+   "name": "bone14",
+   "parent": "bone16",
+   "origin": [
+    7.82651,
+    39.04426,
+    -0.89715
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone4",
+   "parent": "bone14",
+   "origin": [
+    7.7601,
+    37.22176,
+    1.42653
+   ],
+   "rotation": [
+    38.03221,
+    -9.37411,
+    11.76292
+   ]
+  },
+  {
+   "name": "bone5",
+   "parent": "bone14",
+   "origin": [
+    7.73958,
+    34.79177,
+    1.43859
+   ],
+   "rotation": [
+    50.53221,
+    -9.37411,
+    11.76292
+   ]
+  },
+  {
+   "name": "bone24",
+   "parent": "bone16",
+   "origin": [
+    8.49064,
+    37.9197,
+    -0.55769
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone15",
+   "parent": "bone24",
+   "origin": [
+    7.07069,
+    37.57422,
+    0.14606
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone2",
+   "parent": "bone15",
+   "origin": [
+    7.08179,
+    34.54364,
+    -0.54093
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone12_r",
+   "parent": "bone2",
+   "origin": [
+    7.51452,
+    34.52236,
+    0.16121
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone10_r",
+   "parent": "bone15",
+   "origin": [
+    8.50008,
+    34.65405,
+    1.46179
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone11_r",
+   "parent": "bone15",
+   "origin": [
+    8.50328,
+    34.72877,
+    1.46268
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone13_r",
+   "parent": "bone15",
+   "origin": [
+    9.67848,
+    34.5943,
+    -0.54118
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone43",
+   "parent": "bone24",
+   "origin": [
+    8.46347,
+    30.3165,
+    0.04683
+   ],
+   "rotation": [
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone67_r",
+   "parent": "bone43",
+   "origin": [
+    6.6537,
+    31.67694,
+    1.38701
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone23",
+   "parent": "bone67_r",
+   "origin": [
+    8.41245,
+    24.27352,
+    0.29645
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone41",
+   "parent": "bone23",
+   "origin": [
+    8.41245,
+    24.27352,
+    0.29645
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ]
+  },
+  {
+   "name": "bone42",
+   "parent": "bone41",
+   "origin": [
+    8.41245,
+    24.27352,
+    0.60263
+   ],
+   "rotation": [
+    -7.5,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone26",
+   "parent": "bone23",
+   "origin": [
+    8.4463,
+    28.28303,
+    0.27655
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone27",
+   "parent": "bone23",
+   "origin": [
+    8.4463,
+    28.28303,
+    0.27655
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ]
+  },
+  {
+   "name": "bone8",
+   "parent": "bone27",
+   "origin": [
+    0.66407,
+    23.09483,
+    -4.49118
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone28",
+   "parent": "bone23",
+   "origin": [
+    8.4463,
+    28.28303,
+    0.27655
+   ],
+   "rotation": [
+    0,
+    -180,
+    0
+   ]
+  },
+  {
+   "name": "bone3",
+   "parent": "bone28",
+   "origin": [
+    0.42503,
+    23.41883,
+    3.73445
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone6",
+   "parent": "bone28",
+   "origin": [
+    29.55315,
+    28.27883,
+    0.64852
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone7",
+   "parent": "bone28",
+   "origin": [
+    29.55315,
+    28.27883,
+    -1.90298
+   ],
+   "rotation": [
+    0,
+    -180,
+    0
+   ]
+  },
+  {
+   "name": "bone29",
+   "parent": "bone23",
+   "origin": [
+    8.4463,
+    28.28303,
+    0.27655
+   ],
+   "rotation": [
+    0,
+    -90,
+    0
+   ]
+  },
+  {
+   "name": "bone34",
+   "parent": "bone23",
+   "origin": [
+    8.44253,
+    27.83651,
+    0.27876
+   ],
+   "rotation": [
+    0,
+    0,
+    -180
+   ]
+  },
+  {
+   "name": "bone30",
+   "parent": "bone34",
+   "origin": [
+    8.44253,
+    27.83651,
+    0.27876
+   ],
+   "rotation": [
+    0,
+    -90,
+    0
+   ]
+  },
+  {
+   "name": "bone31",
+   "parent": "bone34",
+   "origin": [
+    8.44253,
+    27.83651,
+    0.27876
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone9_r",
+   "parent": "bone31",
+   "origin": [
+    8.44325,
+    27.9214,
+    1.19688
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone32",
+   "parent": "bone34",
+   "origin": [
+    8.44253,
+    27.83651,
+    0.27876
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ]
+  },
+  {
+   "name": "bone33",
+   "parent": "bone34",
+   "origin": [
+    8.44253,
+    27.83651,
+    0.27876
+   ],
+   "rotation": [
+    0,
+    -180,
+    0
+   ]
+  },
+  {
+   "name": "bone35",
+   "parent": "bone23",
+   "origin": [
+    8.41245,
+    24.27352,
+    0.29645
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone36",
+   "parent": "bone35",
+   "origin": [
+    8.41245,
+    24.27352,
+    0.60263
+   ],
+   "rotation": [
+    -7.5,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone37",
+   "parent": "bone23",
+   "origin": [
+    8.41245,
+    24.27352,
+    0.29645
+   ],
+   "rotation": [
+    0,
+    -180,
+    0
+   ]
+  },
+  {
+   "name": "bone38",
+   "parent": "bone37",
+   "origin": [
+    8.41245,
+    24.27352,
+    0.60263
+   ],
+   "rotation": [
+    -7.5,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone39",
+   "parent": "bone23",
+   "origin": [
+    8.41245,
+    24.27352,
+    0.29645
+   ],
+   "rotation": [
+    0,
+    -90,
+    0
+   ]
+  },
+  {
+   "name": "bone40",
+   "parent": "bone39",
+   "origin": [
+    8.41245,
+    24.27352,
+    0.60263
+   ],
+   "rotation": [
+    -7.5,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "right_hand_fix_a",
+   "parent": "bone67_r",
+   "origin": [
+    8.46347,
+    30.3165,
+    0.04683
+   ],
+   "rotation": [
+    -10,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "right_hand_fix_b",
+   "parent": "right_hand_fix_a",
+   "origin": [
+    8.92841,
+    38.24393,
+    -0.54616
+   ],
+   "rotation": [
+    2.49313,
+    -0.18521,
+    1.74597
+   ]
+  },
+  {
+   "name": "RightHand",
+   "parent": "right_hand_fix_b",
+   "origin": [
+    9.68899,
+    19.95413,
+    -2.44629
+   ],
+   "rotation": [
+    7.5,
+    0,
+    -5
+   ]
+  },
+  {
+   "name": "indexFinger2",
+   "parent": "RightHand",
+   "origin": [
+    6.55851,
+    18.42403,
+    -0.82041
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past14",
+   "parent": "indexFinger2",
+   "origin": [
+    7.53217,
+    20.28776,
+    -0.82966
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "pasr2",
+   "parent": "past14",
+   "origin": [
+    7.06652,
+    19.11417,
+    -0.82384
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past15",
+   "parent": "pasr2",
+   "origin": [
+    6.55851,
+    18.42403,
+    -0.82041
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "RightHand2",
+   "parent": "RightHand",
+   "origin": [
+    6.58466,
+    18.46994,
+    -0.20279
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past20",
+   "parent": "RightHand2",
+   "origin": [
+    7.54493,
+    20.28776,
+    -0.21181
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past19",
+   "parent": "RightHand2",
+   "origin": [
+    7.08406,
+    19.13788,
+    -0.2061
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past18",
+   "parent": "past19",
+   "origin": [
+    6.58466,
+    18.46994,
+    -0.20279
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "RightHand3",
+   "parent": "RightHand",
+   "origin": [
+    7.46838,
+    20.28776,
+    0.06201
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past23",
+   "parent": "RightHand3",
+   "origin": [
+    7.46838,
+    20.28776,
+    0.06201
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past22",
+   "parent": "past23",
+   "origin": [
+    7.04113,
+    19.30389,
+    0.0669
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past21",
+   "parent": "RightHand3",
+   "origin": [
+    6.6018,
+    18.79131,
+    0.06944
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "meadelFinger",
+   "parent": "RightHand",
+   "origin": [
+    7.06487,
+    19.04301,
+    -0.48832
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past31",
+   "parent": "meadelFinger",
+   "origin": [
+    7.54493,
+    20.28776,
+    -0.4945
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past16",
+   "parent": "past31",
+   "origin": [
+    7.06487,
+    19.04301,
+    -0.48832
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past17",
+   "parent": "past16",
+   "origin": [
+    6.53112,
+    18.28631,
+    -0.48456
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bigFinger2",
+   "parent": "RightHand",
+   "origin": [
+    7.47252,
+    22.35263,
+    -2.63903
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past1",
+   "parent": "bigFinger2",
+   "origin": [
+    7.82338,
+    23.00011,
+    -1.96956
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past13",
+   "parent": "bigFinger2",
+   "origin": [
+    7.47252,
+    22.35263,
+    -2.63903
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "body8",
+   "parent": "chest",
+   "origin": [
+    0,
+    33.4,
+    0.5
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair_long",
+   "parent": "chest",
+   "origin": [
+    0,
+    43.4,
+    3
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair6",
+   "parent": "hair_long",
+   "origin": [
+    0,
+    43.4,
+    3
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair19",
+   "parent": "hair6",
+   "origin": [
+    3.78,
+    43.6,
+    3.45
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair21",
+   "parent": "hair19",
+   "origin": [
+    6.489,
+    33.5,
+    4.55
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair23",
+   "parent": "hair21",
+   "origin": [
+    6.867,
+    23.5,
+    5.15
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair18",
+   "parent": "hair6",
+   "origin": [
+    2.28,
+    43.6,
+    3.45
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair22",
+   "parent": "hair18",
+   "origin": [
+    3.914,
+    33.5,
+    4.55
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair29",
+   "parent": "hair22",
+   "origin": [
+    4.142,
+    23.5,
+    5.15
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair20",
+   "parent": "hair6",
+   "origin": [
+    0.78,
+    43.6,
+    3.45
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair27",
+   "parent": "hair20",
+   "origin": [
+    1.339,
+    33.5,
+    4.55
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair28",
+   "parent": "hair27",
+   "origin": [
+    1.417,
+    23.5,
+    5.15
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "back_hair7",
+   "parent": "hair_long",
+   "origin": [
+    0,
+    43.4,
+    3.2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair14",
+   "parent": "hair_long",
+   "origin": [
+    -0.78,
+    43.6,
+    3.45
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair24",
+   "parent": "hair14",
+   "origin": [
+    -1.339,
+    33.5,
+    4.55
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair26",
+   "parent": "hair24",
+   "origin": [
+    -1.417,
+    23.5,
+    5.15
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair13",
+   "parent": "hair_long",
+   "origin": [
+    -2.28,
+    43.6,
+    3.45
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair16",
+   "parent": "hair13",
+   "origin": [
+    -3.914,
+    33.5,
+    4.55
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair25",
+   "parent": "hair16",
+   "origin": [
+    -4.142,
+    23.5,
+    5.15
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair15",
+   "parent": "hair_long",
+   "origin": [
+    -3.78,
+    43.6,
+    3.45
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair12",
+   "parent": "hair15",
+   "origin": [
+    -6.489,
+    33.5,
+    4.55
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair17",
+   "parent": "hair12",
+   "origin": [
+    -6.867,
+    23.5,
+    5.15
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair3",
+   "parent": "hair_long",
+   "origin": [
+    3.6,
+    41.6,
+    -0.5
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair4",
+   "parent": "hair3",
+   "origin": [
+    3.85,
+    36,
+    -3.9
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair30",
+   "parent": "hair_long",
+   "origin": [
+    -3.6,
+    41.6,
+    -0.5
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hair31",
+   "parent": "hair30",
+   "origin": [
+    -3.85,
+    36,
+    -4.4
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "left arm",
+   "parent": "chest",
+   "origin": [
+    -6.72364,
+    38.7,
+    0.2
+   ],
+   "rotation": [
+    0,
+    0,
+    -7.5
+   ]
+  },
+  {
+   "name": "bone9",
+   "parent": "left arm",
+   "origin": [
+    -8.92841,
+    38.24393,
+    -0.54616
+   ],
+   "rotation": [
+    -2.49762,
+    -0.10901,
+    1.75238
+   ]
+  },
+  {
+   "name": "bone10",
+   "parent": "bone9",
+   "origin": [
+    -7.82651,
+    39.04426,
+    -0.89715
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone11",
+   "parent": "bone10",
+   "origin": [
+    -7.7601,
+    37.22176,
+    1.42653
+   ],
+   "rotation": [
+    38.03221,
+    9.37411,
+    -11.76292
+   ]
+  },
+  {
+   "name": "bone12",
+   "parent": "bone10",
+   "origin": [
+    -7.73958,
+    34.79177,
+    1.43859
+   ],
+   "rotation": [
+    50.53221,
+    9.37411,
+    -11.76292
+   ]
+  },
+  {
+   "name": "bone13",
+   "parent": "bone9",
+   "origin": [
+    -8.49064,
+    37.9197,
+    -0.55769
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone17",
+   "parent": "bone13",
+   "origin": [
+    -7.07069,
+    37.57422,
+    0.14606
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone18",
+   "parent": "bone17",
+   "origin": [
+    -7.08179,
+    34.54364,
+    -0.54093
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone12_l",
+   "parent": "bone18",
+   "origin": [
+    -7.51452,
+    34.52236,
+    0.16121
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone10_l",
+   "parent": "bone17",
+   "origin": [
+    -8.50008,
+    34.65405,
+    1.46179
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone11_l",
+   "parent": "bone17",
+   "origin": [
+    -8.50328,
+    34.72877,
+    1.46268
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone13_l",
+   "parent": "bone17",
+   "origin": [
+    -9.67848,
+    34.5943,
+    -0.54118
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone19",
+   "parent": "bone13",
+   "origin": [
+    -8.46347,
+    30.3165,
+    0.04683
+   ],
+   "rotation": [
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone67_l",
+   "parent": "bone19",
+   "origin": [
+    -6.6537,
+    31.67694,
+    1.38701
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone20",
+   "parent": "bone67_l",
+   "origin": [
+    -8.41245,
+    24.27352,
+    0.29645
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone21",
+   "parent": "bone20",
+   "origin": [
+    -8.41245,
+    24.27352,
+    0.29645
+   ],
+   "rotation": [
+    0,
+    -90,
+    0
+   ]
+  },
+  {
+   "name": "bone22",
+   "parent": "bone21",
+   "origin": [
+    -8.41245,
+    24.27352,
+    0.60263
+   ],
+   "rotation": [
+    -7.5,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone25",
+   "parent": "bone20",
+   "origin": [
+    -8.4463,
+    28.28303,
+    0.27655
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone44",
+   "parent": "bone20",
+   "origin": [
+    -8.4463,
+    28.28303,
+    0.27655
+   ],
+   "rotation": [
+    0,
+    -90,
+    0
+   ]
+  },
+  {
+   "name": "bone45",
+   "parent": "bone20",
+   "origin": [
+    -8.4463,
+    28.28303,
+    0.27655
+   ],
+   "rotation": [
+    0,
+    180,
+    0
+   ]
+  },
+  {
+   "name": "bone46",
+   "parent": "bone20",
+   "origin": [
+    -8.4463,
+    28.28303,
+    0.27655
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ]
+  },
+  {
+   "name": "bone47",
+   "parent": "bone20",
+   "origin": [
+    -8.44253,
+    27.83651,
+    0.27876
+   ],
+   "rotation": [
+    0,
+    0,
+    180
+   ]
+  },
+  {
+   "name": "bone48",
+   "parent": "bone47",
+   "origin": [
+    -8.44253,
+    27.83651,
+    0.27876
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ]
+  },
+  {
+   "name": "bone49",
+   "parent": "bone47",
+   "origin": [
+    -8.44253,
+    27.83651,
+    0.27876
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone9_l",
+   "parent": "bone49",
+   "origin": [
+    -8.44325,
+    27.9214,
+    1.19688
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone50",
+   "parent": "bone47",
+   "origin": [
+    -8.44253,
+    27.83651,
+    0.27876
+   ],
+   "rotation": [
+    0,
+    -90,
+    0
+   ]
+  },
+  {
+   "name": "bone51",
+   "parent": "bone47",
+   "origin": [
+    -8.44253,
+    27.83651,
+    0.27876
+   ],
+   "rotation": [
+    0,
+    180,
+    0
+   ]
+  },
+  {
+   "name": "bone52",
+   "parent": "bone20",
+   "origin": [
+    -8.41245,
+    24.27352,
+    0.29645
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone53",
+   "parent": "bone52",
+   "origin": [
+    -8.41245,
+    24.27352,
+    0.60263
+   ],
+   "rotation": [
+    -7.5,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone54",
+   "parent": "bone20",
+   "origin": [
+    -8.41245,
+    24.27352,
+    0.29645
+   ],
+   "rotation": [
+    0,
+    180,
+    0
+   ]
+  },
+  {
+   "name": "bone55",
+   "parent": "bone54",
+   "origin": [
+    -8.41245,
+    24.27352,
+    0.60263
+   ],
+   "rotation": [
+    -7.5,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bone56",
+   "parent": "bone20",
+   "origin": [
+    -8.41245,
+    24.27352,
+    0.29645
+   ],
+   "rotation": [
+    0,
+    90,
+    0
+   ]
+  },
+  {
+   "name": "bone57",
+   "parent": "bone56",
+   "origin": [
+    -8.41245,
+    24.27352,
+    0.60263
+   ],
+   "rotation": [
+    -7.5,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "left_hand_fix_a",
+   "parent": "bone67_l",
+   "origin": [
+    -8.46347,
+    30.3165,
+    0.04683
+   ],
+   "rotation": [
+    -10,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "left_hand_fix_b",
+   "parent": "left_hand_fix_a",
+   "origin": [
+    -8.92841,
+    38.24393,
+    -0.54616
+   ],
+   "rotation": [
+    2.49313,
+    0.18521,
+    -1.74597
+   ]
+  },
+  {
+   "name": "LeftHand",
+   "parent": "left_hand_fix_b",
+   "origin": [
+    -9.68899,
+    19.95413,
+    -2.44629
+   ],
+   "rotation": [
+    7.5,
+    0,
+    5
+   ]
+  },
+  {
+   "name": "indexFinger3",
+   "parent": "LeftHand",
+   "origin": [
+    -6.55851,
+    18.42403,
+    -0.82041
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past2",
+   "parent": "indexFinger3",
+   "origin": [
+    -7.53217,
+    20.28776,
+    -0.82966
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "pasr3",
+   "parent": "past2",
+   "origin": [
+    -7.06652,
+    19.11417,
+    -0.82384
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past3",
+   "parent": "pasr3",
+   "origin": [
+    -6.55851,
+    18.42403,
+    -0.82041
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "LeftHand2",
+   "parent": "LeftHand",
+   "origin": [
+    -6.58466,
+    18.46994,
+    -0.20279
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past4",
+   "parent": "LeftHand2",
+   "origin": [
+    -7.54493,
+    20.28776,
+    -0.21181
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past5",
+   "parent": "LeftHand2",
+   "origin": [
+    -7.08406,
+    19.13788,
+    -0.2061
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past6",
+   "parent": "past5",
+   "origin": [
+    -6.58466,
+    18.46994,
+    -0.20279
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "LeftHand3",
+   "parent": "LeftHand",
+   "origin": [
+    -7.46838,
+    20.28776,
+    0.06201
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past7",
+   "parent": "LeftHand3",
+   "origin": [
+    -7.46838,
+    20.28776,
+    0.06201
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past8",
+   "parent": "past7",
+   "origin": [
+    -7.04113,
+    19.30389,
+    0.0669
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past9",
+   "parent": "LeftHand3",
+   "origin": [
+    -6.6018,
+    18.79131,
+    0.06944
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "meadelFinger2",
+   "parent": "LeftHand",
+   "origin": [
+    -7.06487,
+    19.04301,
+    -0.48832
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past10",
+   "parent": "meadelFinger2",
+   "origin": [
+    -7.54493,
+    20.28776,
+    -0.4945
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past11",
+   "parent": "past10",
+   "origin": [
+    -7.06487,
+    19.04301,
+    -0.48832
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past12",
+   "parent": "past11",
+   "origin": [
+    -6.53112,
+    18.28631,
+    -0.48456
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bigFinger3",
+   "parent": "LeftHand",
+   "origin": [
+    -7.47252,
+    22.35263,
+    -2.63903
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past24",
+   "parent": "bigFinger3",
+   "origin": [
+    -7.82338,
+    23.00011,
+    -1.96956
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "past25",
+   "parent": "bigFinger3",
+   "origin": [
+    -7.47252,
+    22.35263,
+    -2.63903
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "body",
+   "parent": "torso",
+   "origin": [
+    0,
+    29.4,
+    0.3
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "body5",
+   "parent": "body",
+   "origin": [
+    3.6,
+    30.8,
+    0.2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "skin",
+   "parent": "body5",
+   "origin": [
+    3.725,
+    35.075,
+    -2.075
+   ],
+   "rotation": [
+    0,
+    0,
+    2.5
+   ]
+  },
+  {
+   "name": "skin3",
+   "parent": "body5",
+   "origin": [
+    4.15,
+    36.675,
+    -2.175
+   ],
+   "rotation": [
+    0,
+    0,
+    2.5
+   ]
+  },
+  {
+   "name": "body4",
+   "parent": "body",
+   "origin": [
+    -3.6,
+    30.8,
+    0.2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "skin2",
+   "parent": "body4",
+   "origin": [
+    -4.15,
+    36.675,
+    -2.175
+   ],
+   "rotation": [
+    0,
+    0,
+    -2.5
+   ]
+  },
+  {
+   "name": "body7",
+   "parent": "torso",
+   "origin": [
+    0,
+    29.4,
+    0.3
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "body3",
+   "parent": "body7",
+   "origin": [
+    -3.6,
+    30.8,
+    0.2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt2",
+   "parent": null,
+   "origin": [
+    -17,
+    27.5,
+    0.2
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt8",
+   "parent": null,
+   "origin": [
+    -17,
+    27.8,
+    3.05
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_skirt07b2",
+   "parent": null,
+   "origin": [
+    -17,
+    17.8,
+    5
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_front_flap_2",
+   "parent": null,
+   "origin": [
+    -18.24,
+    27.8,
+    -2.6
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "robe_gold_openwork_L2",
+   "parent": null,
+   "origin": [
+    -18.24,
+    27.8,
+    -2.6
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tor_front_flap_-2",
+   "parent": null,
+   "origin": [
+    18.24,
+    27.8,
+    -2.6
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "robe_gold_openwork_R2",
+   "parent": null,
+   "origin": [
+    18.24,
+    27.8,
+    -2.6
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}
